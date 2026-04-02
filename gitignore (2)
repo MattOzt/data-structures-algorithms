@@ -1,0 +1,15 @@
+# Java
+*.class
+*.jar
+out/
+.idea/
+*.iml
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
